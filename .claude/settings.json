@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sI \"https://d31u72jjifwhxm.cloudfront.net/VIRSA-HERO.mp4\")"
+    ]
+  }
+}
